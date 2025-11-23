@@ -2,6 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: hello-world-deployment
+  namespace: hello-world
   labels:
     app: hello-world
 spec:
@@ -36,7 +37,7 @@ spec:
     app: hello-world
   ports:
     - protocol: TCP
-      port: 80
+      port: 8080
       targetPort: 80
-      nodePort: 30081   
+      nodePort: 30082
   type: NodePort
